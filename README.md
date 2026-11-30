@@ -22,12 +22,7 @@ SpatialWorks brings together smaller geospatial projects that demonstrate core G
 
 ### 1. Map Projections
 
-Comparison of several world projections to examine how coordinate reference systems change area, shape, direction, and distance.
-
-- **World Sinusoidal** — equal-area projection suited to comparisons where area matters.
-- **WGS 84 / Pseudo-Mercator** — conformal locally, but strongly inflates area at high latitudes.
-- **Equidistant Cylindrical** — preserves selected distance relationships while introducing other distortions.
-- **Van der Grinten I** — compromise projection that balances multiple types of distortion.
+Compare four world projections to see how CRS choice changes area, shape, and distance.
 
 <p align="center">
   <img src="projections/sinusoidal.png" width="48%" />
@@ -38,7 +33,7 @@ Comparison of several world projections to examine how coordinate reference syst
 
 ### 2. Proportional-Symbol Mapping
 
-Population totals were mapped with proportional symbols at national, provincial, and metropolitan scales. The work demonstrates an important cartographic distinction: **counts are better represented with proportional symbols than choropleth shading**.
+Use proportional symbols to map population totals at national, provincial, and metropolitan scales.
 
 <p align="center">
   <img src="proportional-symbols/canada-age-65-plus.png" width="48%" />
@@ -49,11 +44,7 @@ Population totals were mapped with proportional symbols at national, provincial,
 
 ### 3. Choropleth Mapping
 
-Three thematic maps explore demographic and socioeconomic patterns using rates, ratios, and normalized values rather than raw totals.
-
-- Population aged 65+ in the Toronto CMA
-- Population change from 2006 to 2016 across Canada
-- Median household income in the Kitchener-Waterloo-Cambridge CMA
+Map older adults in Toronto, population change across Canada, and household income in Kitchener–Waterloo–Cambridge.
 
 <p align="center">
   <img src="choropleths/canada-population-change.png" width="48%" />
@@ -64,13 +55,9 @@ Three thematic maps explore demographic and socioeconomic patterns using rates, 
 
 ### 4. Vector Mapping and Data Integration
 
-These maps demonstrate integration of multiple vector datasets and external spatial sources.
-
-**Victoria Park Tree Inventory** uses point features, attributes, filtering, and cartographic symbology to visualize street trees by diameter at breast height.
+Compare street-tree diameters in Victoria Park. A second QGIS map combines Toronto homicide locations with historical census tracts and Great Lakes bathymetry.
 
 ![Victoria Park tree inventory](vector-mapping/victoria-park-tree-inventory.png)
-
-**Toronto Homicides and Historical Census Geography** combines Toronto homicide locations, 1961 census tracts, Great Lakes bathymetry, and a web basemap in one QGIS composition.
 
 ![Toronto homicide data integration](vector-mapping/toronto-homicides-census-bathymetry.png)
 
@@ -78,7 +65,7 @@ These maps demonstrate integration of multiple vector datasets and external spat
 
 ### 5. Field GIS and ArcGIS Online
 
-A campus coffee-shop census was collected using **ArcGIS Survey123** and later analyzed in **ArcGIS Online**. The workflow included mobile GPS collection, attribute entry, hosted feature layers, proportional symbols, labeling, filtering, and creation of a derived "Best Value" metric.
+Collect a campus coffee-shop census in ArcGIS Survey123, then map a derived best-value measure in ArcGIS Online.
 
 <p align="center">
   <img src="field-gis/survey123-mobile-collection.png" width="30%" />
@@ -89,17 +76,7 @@ A campus coffee-shop census was collected using **ArcGIS Survey123** and later a
 
 ### 6. Interactive Web Mapping
 
-Interactive maps were created with controls not available in static layouts, including:
-
-- layer toggles;
-- feature popups;
-- hover highlighting;
-- zoom controls;
-- scale bars;
-- scale-dependent visibility;
-- query-based feature filtering.
-
-The examples include a global life-expectancy web map and a municipal map whose roads, parks, trails, and boundaries change visibility by map scale.
+Explore a global life-expectancy map and a municipal map with popups, layer controls, and scale-dependent visibility.
 
 <p align="center">
   <img src="web-mapping/global-life-expectancy.png" width="48%" />
