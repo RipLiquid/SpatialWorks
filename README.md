@@ -108,21 +108,9 @@ The examples include a global life-expectancy web map and a municipal map whose 
 
 [View web mapping examples](web-mapping/)
 
-## Tools and Technologies
+## Tools and Coursework
 
-- **QGIS**
-- **ArcGIS Online**
-- **ArcGIS Survey123**
-- Shapefiles and vector feature data
-- CSV and tabular attribute data
-- Coordinate reference systems and map projections
-- Census geography
-- Hosted feature layers
-- Web maps and interactive cartography
-
-## Portfolio Context
-
-These projects originated from university geospatial coursework and have been curated here as a portfolio of selected work.
+These projects grew out of university geospatial coursework. QGIS was used for projections, vector integration, and cartography. ArcGIS Survey123 and ArcGIS Online supported field collection, hosted layers, and interactive maps.
 
 ## Academic Integrity
 
