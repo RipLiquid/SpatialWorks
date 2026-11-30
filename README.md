@@ -1,22 +1,8 @@
 # SpatialWorks
 
-A curated geospatial portfolio featuring GIS, cartography, field data collection, and interactive web mapping projects created with **QGIS**, **ArcGIS Online**, and **ArcGIS Survey123**.
+SpatialWorks is a geospatial portfolio covering map projections, thematic and vector mapping, mobile field collection, and interactive web maps. The projects use QGIS, ArcGIS Online, and Survey123.
 
 ![SpatialWorks portfolio preview](images/portfolio-preview.png)
-
-## Overview
-
-SpatialWorks brings together smaller geospatial projects that demonstrate core GIS and cartographic skills across multiple workflows. Rather than presenting individual course assignments as separate repositories, this portfolio highlights the strongest outputs and the techniques behind them.
-
-| Area | Skills demonstrated |
-| --- | --- |
-| Map projections | CRS selection, projection distortion, equal-area vs. conformal trade-offs |
-| Proportional symbols | Mapping population totals across multiple geographic scales |
-| Choropleth mapping | Rates and ratios, classification, sequential and diverging colour schemes |
-| Vector mapping | Point, polygon, census, bathymetry, and basemap integration |
-| Field GIS | Mobile GPS collection, Survey123, attributes, photos, data quality |
-| ArcGIS Online | Hosted layers, filtering, labels, proportional symbols, derived metrics |
-| Web mapping | Interactive popups, hover highlighting, layer controls, scale-dependent visibility |
 
 ## Featured Work
 
