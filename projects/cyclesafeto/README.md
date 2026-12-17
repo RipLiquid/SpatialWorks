@@ -1,0 +1,101 @@
+# CycleSafeTO
+
+[Back to the SpatialWorks portfolio](../../README.md)
+
+Where do Toronto collisions involving cyclists and killed or seriously injured road users cluster, and how do those clusters overlap with the cycling network? CycleSafeTO compares collision density with lanes, tracks, and trails in ArcGIS Online. The comparison shows spatial overlap and leaves causation open.
+
+![Cyclist collisions and cycling network in Toronto](images/cycling-network-overlay.png)
+
+## Project Outputs
+
+### Cyclist Collision Density
+
+![Cyclist collision density in Toronto](images/cyclist-collision-density.png)
+
+*The heat map shows where cyclist collisions involving killed or seriously injured road users cluster, especially in central Toronto.*
+
+### Collision Density + Cycling Network
+
+The preview above overlays the density layer with cycling facilities by type. The map shows where recorded collisions cluster. Comparing risk between routes would require exposure data such as cyclist volumes.
+
+## Workflow
+
+1. Obtained cyclist collision and cycling-network data from public Toronto data sources.
+2. Exported collision records to CSV and cycling-network features to GeoJSON.
+3. Retained WGS 84 geographic coordinates for compatibility in ArcGIS Online.
+4. Uploaded both datasets as hosted feature layers.
+5. Filtered collision records to cyclist-involved incidents with valid coordinates.
+6. Created a heat map to visualize collision density.
+7. Symbolized cycling infrastructure by facility type.
+8. Adjusted transparency to allow simultaneous interpretation of the heat map and line network.
+9. Exported map views for analysis and communication.
+
+See [docs/methodology.md](docs/methodology.md) for additional detail.
+
+## Tools & Technologies
+
+- **ArcGIS Online**
+- **Hosted feature layers**
+- **CSV** point data
+- **GeoJSON** line data
+- **WGS 84** geographic coordinate system
+- Heat-map / density visualization
+- Attribute filtering and thematic symbology
+- Open municipal geospatial data
+
+## Key Findings
+
+- Collision concentrations were strongest in central Toronto rather than being evenly distributed across the city.
+- Several major downtown and waterfront corridors showed visible concentrations of cyclist KSI incidents.
+- Overlaying collision density with the cycling network helps identify areas where safety conditions and infrastructure history warrant deeper investigation.
+
+These findings are descriptive and should be interpreted alongside the project limitations below.
+
+## Limitations
+
+- The collision dataset focuses on **killed or seriously injured (KSI)** road users, so minor and unreported collisions are not represented.
+- Records with missing or invalid coordinates were excluded from the spatial visualization.
+- The cycling-network layer represents the network available when the project was completed and does not reconstruct the network as it existed at the date of every collision.
+- A visual overlap between collisions and cycling infrastructure does **not** establish causation.
+- Exposure variables such as cyclist volumes, traffic volumes, intersection design, speed limits, and infrastructure age were not modeled.
+- The maps represent a project snapshot completed in **November 2025**; source datasets may have been updated since then.
+
+## Data Sources
+
+The original analysis used public data from the City of Toronto / Toronto Police Service ecosystem. Raw third-party datasets are not redistributed in this repository; instead, the current public source pages are documented in [data/README.md](data/README.md).
+
+- **Traffic Collisions** — Toronto Police Service / City of Toronto Open Data
+- **Cycling Network** — City of Toronto Transportation Services / Open Data
+
+## Repository Structure
+
+```text
+projects/cyclesafeto/
+├── README.md
+├── .gitignore
+├── images/
+│   ├── cyclist-collision-density.png
+│   └── cycling-network-overlay.png
+├── docs/
+│   └── methodology.md
+└── data/
+    └── README.md
+```
+
+## Reproducing the Analysis
+
+Download the collision and cycling-network layers from the [data guide](data/README.md). Import them into ArcGIS Online, filter to cyclist records with valid coordinates, and overlay the heat map and facility lines. See the [methodology](docs/methodology.md) for filtering, symbology, and transparency settings.
+
+## Skills Demonstrated
+
+`ArcGIS Online` · `GIS` · `Spatial Analysis` · `Open Data` · `Heat Mapping` · `Vector Data` · `Cartography` · `Transportation GIS` · `Data Quality` · `Spatial Communication`
+
+## Academic Context
+
+This project originated from coursework in **GEOG 187: Geospatial Data Science** and has been reorganized here.
+
+## Academic Integrity
+
+This repository contains university coursework shared for portfolio review and educational reference only. Copying, redistributing, or submitting this work as coursework is not permitted.
+
+See [ACADEMIC_INTEGRITY.md](ACADEMIC_INTEGRITY.md) for details.
