@@ -1,10 +1,16 @@
 # SpatialWorks
 
-SpatialWorks is a geospatial portfolio covering map projections, thematic and vector mapping, mobile field collection, and interactive web maps. The projects use QGIS, ArcGIS Online, and Survey123.
+SpatialWorks is my GIS portfolio. It collects projects in terrain cartography, election geography, and transportation safety alongside coursework in map projections, field data collection, and web mapping. I used QGIS, ArcGIS Online, and Survey123.
 
-![SpatialWorks portfolio preview](images/portfolio-preview.png)
+## Selected GIS Projects
 
-## Featured Work
+| Map preview | Project |
+| --- | --- |
+| <a href="projects/terrainforge/images/terrain-map.png"><img src="images/selected/terrainforge.jpg" width="240" alt="Shaded terrain map of Hamilton and Burlington"></a> | **[TerrainForge](projects/terrainforge/)** · QGIS cartography using elevation, hillshade, and contours to show relief in Hamilton–Burlington. |
+| <a href="projects/electionatlas/images/michigan-2020-2024-shift.png"><img src="images/selected/electionatlas.jpg" width="240" alt="Michigan county map of presidential vote-margin shifts from 2020 to 2024"></a> | **[ElectionAtlas](projects/electionatlas/)** · County FIPS joins and diverging symbology show how presidential vote margins shifted across Michigan. |
+| <a href="projects/cyclesafeto/images/cycling-network-overlay.png"><img src="images/selected/cyclesafeto.jpg" width="240" alt="Toronto cyclist collision density overlaid with cycling facilities"></a> | **[CycleSafeTO](projects/cyclesafeto/)** · ArcGIS Online overlays serious cyclist collision hotspots with Toronto's cycling network. |
+
+## GIS Exercises and Fieldwork
 
 ### 1. Map Projections
 
