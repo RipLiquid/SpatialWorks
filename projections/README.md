@@ -1,13 +1,15 @@
 # Map Projections
 
+[Back to the coursework directory](../README.md#gis-exercises-and-fieldwork)
+
 This section compares four projected coordinate systems and the distortions they introduce when representing the world on a flat surface.
 
 ## Maps
 
-- `sinusoidal.png` — World Sinusoidal, an equal-area pseudocylindrical projection.
-- `pseudo-mercator.png` — WGS 84 / Pseudo-Mercator, which preserves local shape but strongly distorts area at high latitudes.
-- `equidistant-cylindrical.png` — Equidistant Cylindrical, preserving selected distance relationships.
-- `van-der-grinten.png` — Van der Grinten I, a compromise projection.
+- [Sinusoidal](sinusoidal.png) — World Sinusoidal, an equal-area pseudocylindrical projection.
+- [Pseudo-Mercator](pseudo-mercator.png) — WGS 84 / Pseudo-Mercator, which preserves local shape but strongly distorts area at high latitudes.
+- [Equidistant Cylindrical](equidistant-cylindrical.png) — Equidistant Cylindrical, preserving selected distance relationships.
+- [Van der Grinten I](van-der-grinten.png) — Van der Grinten I, a compromise projection.
 
 ## Skills Demonstrated
 

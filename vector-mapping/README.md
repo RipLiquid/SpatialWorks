@@ -1,10 +1,16 @@
 # Vector Mapping and Data Integration
 
+[Back to the coursework directory](../README.md#gis-exercises-and-fieldwork)
+
 ## Victoria Park Tree Inventory
+
+[Open the tree inventory map](victoria-park-tree-inventory.png)
 
 A QGIS map of street trees in the Victoria Park Heritage District. The source inventory contains point features with tree attributes such as species and diameter at breast height (DBH). The workflow included attribute-table inspection, expression-based filtering, vector symbology, and layout design.
 
 ## Toronto Homicides and Historical Census Geography
+
+[Open the historical Toronto map](toronto-homicides-census-bathymetry.png)
 
 A multi-source QGIS composition integrating:
 

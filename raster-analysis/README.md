@@ -1,6 +1,6 @@
 # Ontario Raster Analysis
 
-[Back to SpatialWorks](../README.md)
+[Back to the coursework directory](../README.md#gis-exercises-and-fieldwork)
 
 These GDS 281 ArcGIS Pro exercises compare census-derived proportions and other indicators on a common raster grid.
 
