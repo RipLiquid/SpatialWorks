@@ -1,11 +1,14 @@
 # SpatialWorks
 
-SpatialWorks is my GIS portfolio. It collects projects in terrain cartography, election geography, and transportation safety alongside coursework in map projections, field data collection, and web mapping. I used QGIS, ArcGIS Online, and Survey123.
+SpatialWorks is my GIS portfolio. It brings together satellite remote sensing, municipal spatial analysis, and cartography using QGIS, ArcGIS Pro, ArcGIS Online, Survey123, and CATALYST Focus.
 
 ## Selected GIS Projects
 
 | Map preview | Project |
 | --- | --- |
+| <a href="projects/remote-sensing/images/kelowna-nir.jpg"><img src="images/selected/remote-sensing.jpg" width="240" alt="Two-date Landsat composite near Kelowna"></a> | **[Satellite Image Classification and Change Detection](projects/remote-sensing/)** · Sentinel-2 land-cover classification near Guelph and Landsat change detection near Kelowna. |
+| <a href="projects/brantford-flood-exposure/images/brantford-floodplain.jpg"><img src="images/selected/brantford-flood-exposure.jpg" width="240" alt="Regulatory floodplain and exposed infrastructure in Brantford"></a> | **[Brantford Floodplain Exposure](projects/brantford-flood-exposure/)** · ArcGIS Pro overlays quantify the infrastructure within Brantford’s regulatory floodplain. |
+| <a href="projects/edmonton-311/images/edmonton-311.jpg"><img src="images/selected/edmonton-311.jpg" width="240" alt="Neighbourhood counts of Edmonton 311 pothole requests"></a> | **[Edmonton 311 Pothole Requests](projects/edmonton-311/)** · A validated neighbourhood join turns 311 reports into an interactive ArcGIS Online map. |
 | <a href="projects/terrainforge/images/terrain-map.png"><img src="images/selected/terrainforge.jpg" width="240" alt="Shaded terrain map of Hamilton and Burlington"></a> | **[TerrainForge](projects/terrainforge/)** · QGIS cartography using elevation, hillshade, and contours to show relief in Hamilton–Burlington. |
 | <a href="projects/electionatlas/images/michigan-2020-2024-shift.png"><img src="images/selected/electionatlas.jpg" width="240" alt="Michigan county map of presidential vote-margin shifts from 2020 to 2024"></a> | **[ElectionAtlas](projects/electionatlas/)** · County FIPS joins and diverging symbology show how presidential vote margins shifted across Michigan. |
 | <a href="projects/cyclesafeto/images/cycling-network-overlay.png"><img src="images/selected/cyclesafeto.jpg" width="240" alt="Toronto cyclist collision density overlaid with cycling facilities"></a> | **[CycleSafeTO](projects/cyclesafeto/)** · ArcGIS Online overlays serious cyclist collision hotspots with Toronto's cycling network. |
@@ -77,9 +80,15 @@ Explore a global life-expectancy map and a municipal map with popups, layer cont
 
 [View web mapping examples](web-mapping/)
 
+### 7. Raster Analysis
+
+Compare census-derived measures and estimated emissions with raster preparation and reclassification in ArcGIS Pro.
+
+[View the Ontario raster maps](raster-analysis/)
+
 ## Tools and Coursework
 
-These projects grew out of university geospatial coursework. QGIS was used for projections, vector integration, and cartography. ArcGIS Survey123 and ArcGIS Online supported field collection, hosted layers, and interactive maps.
+These projects grew out of university geospatial coursework. QGIS and ArcGIS Pro supported cartography and spatial analysis. Survey123 and ArcGIS Online supported field collection, hosted layers, and interactive maps. CATALYST Focus and Python supported the satellite imagery work.
 
 ## Academic Integrity
 
